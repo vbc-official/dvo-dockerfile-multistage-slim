@@ -1,0 +1,17 @@
+{
+  "name": "dvo-dockerfile-multistage-slim",
+  "displayName": "Multi-Stage Slim Dockerfiles and Non-Root Container Images (Tối ưu Dockerfile Multi-Stage gọn nhẹ và chạy Non-Root)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-dockerfile-multistage-slim",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multi-Stage Slim Dockerfiles and Non-Root Container Images | Tối ưu Dockerfile Multi-Stage gọn nhẹ và chạy Non-Root - Xây dựng container image production tối giản",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-dockerfile-multistage-slim (Tối ưu Dockerfile Multi-Stage gọn nhẹ và chạy Non-Root) to my current task",
+    "Validate inputs and checklist for dvo-dockerfile-multistage-slim"
+  ]
+}
